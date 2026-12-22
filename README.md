@@ -5,7 +5,7 @@ Computer Engineering Student at Ege University
 </h3>
 
 <p align="center">
-  <a href="https://tarkanmecityildiz.me/">
+  <a href="https://tarkanmecityildiz.com/">
     <img src="https://img.shields.io/badge/Website-tarkanmecityildiz.me-blue?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/tarkanmecityildiz">
