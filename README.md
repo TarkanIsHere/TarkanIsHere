@@ -24,7 +24,7 @@ Computer Engineering Student at Ege University
 - 💻 Interested in **Software Development, Backend Systems and Algorithms**
 - 🧠 Currently improving my **Data Structures & Algorithms** skills
 - 🚀 Interested in building scalable and maintainable applications
-- 🌐 Personal website: **[tarkanmecityildiz.me](https://tarkanmecityildiz.me/)**
+- 🌐 Personal website: **[tarkanmecityildiz.com](https://tarkanmecityildiz.com/)**
 - 📫 Contact: **tarkanyildiz600@gmail.com**
 
 ---
